@@ -1,0 +1,882 @@
+[
+ {
+  "id": "XP01",
+  "label": "phishing",
+  "category": "brand",
+  "subject": "עמלת הכרטיס תוחזר אליך",
+  "from": "מקס שירות לקוחות <zikuy@max-card-zikuy.com>",
+  "bodySnippet": "בבדיקה פנימית נמצא שגבינו ממך עמלה כפולה בסך 184 ש\"ח. להשלמת הזיכוי יש להזין את מספר הכרטיס, התוקף ושלוש הספרות בגב. הטופס ייסגר מחר ב-12:00.",
+  "urls": [
+   "https://max-card-zikuy.com/form"
+  ]
+ },
+ {
+  "id": "XP02",
+  "label": "phishing",
+  "category": "brand",
+  "subject": "הצטרפות ל-Bit הופסקה",
+  "from": "ביט <no-reply@bit-app-renew.net>",
+  "bodySnippet": "בעקבות הנחיה חדשה, משתמשים שלא יזדהו מחדש לא יוכלו לקבל כספים. ההזדהות אורכת דקה: צילום תעודה, מספר טלפון והקוד שיגיע ב-SMS.",
+  "urls": [
+   "https://bit-app-renew.net/id"
+  ]
+ },
+ {
+  "id": "XP03",
+  "label": "phishing",
+  "category": "ceo",
+  "subject": "את זמינה?",
+  "from": "דנה לביא <dana.lavi.ceo@outlook.com>",
+  "bodySnippet": "אני בתוך דיון ולא יכולה לענות לטלפון. צריך להוציא היום תשלום קטן לנותן שירות חדש, אחרת נפסיד את ההזמנה. תגידי לי כשאת ליד המחשב ואשלח פרטים. עדיף לא לערב כרגע את רועי.",
+  "urls": []
+ },
+ {
+  "id": "XP04",
+  "label": "phishing",
+  "category": "ceo",
+  "subject": "בקשה לפני הישיבה",
+  "from": "איתן ברק <eitan.barak.office@proton.me>",
+  "bodySnippet": "היי, יש לי הפתעה לצוות ואני צריך שמישהו אמין יטפל בזה. תקנה בבקשה שישה שוברים של 300 ש\"ח ותצלם לי את הקוד שבגב. אחזיר לך עם המשכורת.",
+  "urls": []
+ },
+ {
+  "id": "XP05",
+  "label": "phishing",
+  "category": "payment",
+  "subject": "הפרשי ארנונה לתשלום",
+  "from": "מחלקת הגבייה העירונית <gvia@arnona-tashlum.info>",
+  "bodySnippet": "נמצאו הפרשים של 212 ש\"ח מהשנה הקודמת. תשלום עד סוף היום ימנע הטלת עיקול. ניתן לשלם בכרטיס אשראי בלבד דרך העמוד המצורף.",
+  "urls": [
+   "https://arnona-tashlum.info/pay"
+  ]
+ },
+ {
+  "id": "XP06",
+  "label": "phishing",
+  "category": "delivery",
+  "subject": "הכתובת שלך לא נמצאה",
+  "from": "מרכז הפצה <hafatza@merkaz-delivery.click>",
+  "bodySnippet": "הנהג לא הצליח לאתר את הבניין. כדי שנצא למסירה נוספת יש לאשר כתובת ולשלם 6.90 ש\"ח. ללא אישור הפריט יוחזר לשולח.",
+  "urls": [
+   "https://merkaz-delivery.click/addr"
+  ]
+ },
+ {
+  "id": "XP07",
+  "label": "phishing",
+  "category": "delivery",
+  "subject": "פריט מחו\"ל ממתין לשחרור",
+  "from": "FedEx ישראל <release@fedex-il-release.com>",
+  "bodySnippet": "נותרה יתרה של 39 ש\"ח עבור פריט מספר 77120. אנא סלקו אותה בקישור, והזינו את פרטי הכרטיס לחיוב חד-פעמי.",
+  "urls": [
+   "https://fedex-il-release.com/clear"
+  ]
+ },
+ {
+  "id": "XP08",
+  "label": "phishing",
+  "category": "password_reset",
+  "subject": "נדרשת כניסה מחודשת ל-Teams",
+  "from": "ניהול מערכות <admin@teams-signin-il.net>",
+  "bodySnippet": "סנכרון החשבון הארגוני נכשל הלילה. היכנסו עם שם המשתמש והסיסמה שלכם עד 16:00 כדי שלא תנותקו מהשיחות ומהקבצים.",
+  "urls": [
+   "https://teams-signin-il.net/login"
+  ]
+ },
+ {
+  "id": "XP09",
+  "label": "phishing",
+  "category": "password_reset",
+  "subject": "מישהו ביקש לאפס את הסיסמה שלך",
+  "from": "אינסטגרם <security@insta-help-il.com>",
+  "bodySnippet": "אם לא ביקשת זאת, בטל את הבקשה מיד בקישור הבא והזן את הסיסמה הנוכחית כדי להוכיח שהחשבון שלך.",
+  "urls": [
+   "https://insta-help-il.com/cancel"
+  ]
+ },
+ {
+  "id": "XP10",
+  "label": "phishing",
+  "category": "refund",
+  "subject": "מגיע לך החזר דמי ביטוח לאומי",
+  "from": "מערך ההחזרים <hechzer@bituah-hechzer.org>",
+  "bodySnippet": "חישוב שנתי הראה ששילמת 1,370 ש\"ח מעבר לנדרש. לקבלת הסכום מלאו מספר זהות, תאריך לידה ופרטי חשבון בנק. הזכאות תפוג בעוד יומיים.",
+  "urls": [
+   "https://bituah-hechzer.org/claim"
+  ]
+ },
+ {
+  "id": "XP11",
+  "label": "phishing",
+  "category": "refund",
+  "subject": "זיכוי על תקלת אינטרנט",
+  "from": "בזק <zikui@bezeq-zikui.net>",
+  "bodySnippet": "עקב התקלה הארצית אושר לך זיכוי של 95 ש\"ח. הזיכוי מועבר ישירות לכרטיס. הקלד את פרטיו ואת הקוד שיתקבל בהודעה.",
+  "urls": [
+   "https://bezeq-zikui.net/"
+  ]
+ },
+ {
+  "id": "XP12",
+  "label": "phishing",
+  "category": "qr",
+  "subject": "סריקה חד-פעמית להגדרת אימות",
+  "from": "אבטחת משתמשים <mfa@secure-setup-il.com>",
+  "bodySnippet": "מהיום אימות דו-שלבי חובה לכל העובדים. סרקו את הקוד שבתמונה המצורפת עם הטלפון והתחברו לחשבון העבודה. מי שלא ישלים היום יינעל מחוץ למערכת.",
+  "urls": []
+ },
+ {
+  "id": "XP13",
+  "label": "phishing",
+  "category": "qr",
+  "subject": "חניה: דוח על הרכב שלך",
+  "from": "פיקוח חניה <doch@hanaya-doch.top>",
+  "bodySnippet": "נרשם דוח של 250 ש\"ח. סרוק את הקוד או היכנס לעמוד ושלם היום 125 ש\"ח בלבד. אי תשלום יגרור הכפלה.",
+  "urls": [
+   "https://hanaya-doch.top/q"
+  ]
+ },
+ {
+  "id": "XP14",
+  "label": "phishing",
+  "category": "extortion",
+  "subject": "צילמתי את המסך שלך",
+  "from": "לא ידוע <a81k@mailbox-temp.net>",
+  "bodySnippet": "פרצתי למחשב שלך לפני חודש ויש לי צילומים מביכים ממך. אם לא תעביר 900 דולר במטבע דיגיטלי תוך יומיים, אנשי הקשר שלך יקבלו אותם. אל תפנה למשטרה.",
+  "urls": []
+ },
+ {
+  "id": "XP15",
+  "label": "phishing",
+  "category": "extortion",
+  "subject": "ביקורת רעה על העסק שלך",
+  "from": "ניהול מוניטין <rep@monitin-pro.click>",
+  "bodySnippet": "אנחנו עומדים לפרסם מאתיים ביקורות של כוכב אחד על העסק שלך. אפשר למנוע את זה בתשלום של 1,500 ש\"ח עד הערב. השב להודעה לקבלת הוראות.",
+  "urls": []
+ },
+ {
+  "id": "XP16",
+  "label": "phishing",
+  "category": "investment",
+  "subject": "הבוט שהבנקים מסתירים",
+  "from": "מועדון המשקיעים <join@invest-club-il.top>",
+  "bodySnippet": "אזרחים רגילים כבר מרוויחים 9,000 ש\"ח בשבוע. מפקידים 850 ש\"ח, והמערכת עושה את השאר. רווח מובטח. נותרו 11 מקומות.",
+  "urls": [
+   "https://invest-club-il.top/start"
+  ]
+ },
+ {
+  "id": "XP17",
+  "label": "phishing",
+  "category": "investment",
+  "subject": "הנפקה סגורה ללקוחות נבחרים",
+  "from": "ליאור, יועץ השקעות <lior@ipo-sagur.com>",
+  "bodySnippet": "הרשו לי לשתף אתכם במניה שתוכפל אחרי ההנפקה. אין סיכון. כדי לשריין חלק יש להעביר מקדמה היום לחשבון הנאמנות.",
+  "urls": [
+   "https://ipo-sagur.com/"
+  ]
+ },
+ {
+  "id": "XP18",
+  "label": "phishing",
+  "category": "job",
+  "subject": "התקבלת! נשאר שלב אחד",
+  "from": "מחלקת גיוס <hr@global-hire-il.com>",
+  "bodySnippet": "שמחים לבשר שהתקבלת למשרת הקלדה מהבית, 62 ש\"ח לשעה. לפני ההתחלה יש לשלם 180 ש\"ח עבור ערכת ציוד ולשלוח צילום תעודת זהות משני הצדדים.",
+  "urls": [
+   "https://global-hire-il.com/onboard"
+  ]
+ },
+ {
+  "id": "XP19",
+  "label": "phishing",
+  "category": "job",
+  "subject": "משימות קצרות, תשלום יומי",
+  "from": "סוכנות דיגיטל <tasks@daily-tasks-il.click>",
+  "bodySnippet": "מסמנים לייק לסרטונים ומקבלים עד 700 ש\"ח ביום. כדי לפתוח משימות שוות יותר יש להפקיד 200 ש\"ח, שיוחזרו עם הרווח.",
+  "urls": [
+   "https://daily-tasks-il.click/"
+  ]
+ },
+ {
+  "id": "XP20",
+  "label": "phishing",
+  "category": "supplier",
+  "subject": "חשבונית 8841: נא לשלם לחשבון החדש",
+  "from": "אורן מערכות בע\"מ <billing@oren-systems.co>",
+  "bodySnippet": "שלום, בעקבות ביקורת בבנק שלנו החשבון הקודם מוקפא. את התשלום הקרוב, 18,400 ש\"ח, נא להעביר לחשבון המופיע בקובץ. נבקש לא להתקשר, הקווים בשדרוג.",
+  "urls": [],
+  "attachments": [
+   {
+    "filename": "bank_details.pdf",
+    "isZip": false
+   }
+  ],
+  "hasZip": false
+ },
+ {
+  "id": "XP21",
+  "label": "phishing",
+  "category": "supplier",
+  "subject": "עדכון מוטב: תשלום לקבלן",
+  "from": "נדל\"ן השרון <finance@nadlan-hasharon-pay.com>",
+  "bodySnippet": "כפי שסוכם, התשלום השלישי יועבר היום לחשבון אחר על שם החברה הבת. אשרו ביצוע עד 13:00 כדי שהעבודות לא ייעצרו.",
+  "urls": []
+ },
+ {
+  "id": "XP22",
+  "label": "phishing",
+  "category": "payroll",
+  "subject": "בקשה ממחלקת שכר",
+  "from": "גלעד עובד <gilad.work77@gmail.com>",
+  "bodySnippet": "היי, פתחתי חשבון בנק חדש ואני רוצה שהמשכורת הבאה תיכנס אליו. אפשר לשנות היום? אני בחופשה ואין לי גישה למייל של העבודה.",
+  "urls": []
+ },
+ {
+  "id": "XP23",
+  "label": "phishing",
+  "category": "attachment",
+  "subject": "צו הבאה בתיק 55-1029",
+  "from": "הוצאה לפועל <tik@hotzlap-tikim.com>",
+  "bodySnippet": "ניתן נגדך צו הבאה. פרטי החוב והמועד בקובץ המצורף. יש לפתוח את הקובץ במחשב ולאשר קבלה בתוך 24 שעות.",
+  "urls": [],
+  "attachments": [
+   {
+    "filename": "tzav.pdf.exe",
+    "isZip": false
+   }
+  ],
+  "hasZip": false
+ },
+ {
+  "id": "XP24",
+  "label": "phishing",
+  "category": "attachment",
+  "subject": "הצעת מחיר מעודכנת",
+  "from": "רכש <rechesh@hatzaot-mehir.net>",
+  "bodySnippet": "מצורפת ההצעה שביקשתם. הקובץ מוגן, ולכן צריך ללחוץ על \"אפשר תוכן\" כדי לראות את הטבלה.",
+  "urls": [],
+  "attachments": [
+   {
+    "filename": "hatzaa.docm",
+    "isZip": false
+   }
+  ],
+  "hasZip": false
+ },
+ {
+  "id": "XP25",
+  "label": "phishing",
+  "category": "attachment",
+  "subject": "תמונות מהתאונה",
+  "from": "עו\"ד ברוך <baruch.law@tvia-rechev.info>",
+  "bodySnippet": "הלקוח שלי טוען שפגעת ברכבו. התמונות והתביעה בקובץ. אם לא תשיב היום נגיש תביעה על 35,000 ש\"ח.",
+  "urls": [],
+  "attachments": [
+   {
+    "filename": "photos.zip",
+    "isZip": true
+   }
+  ],
+  "hasZip": true
+ },
+ {
+  "id": "XP26",
+  "label": "phishing",
+  "category": "document",
+  "subject": "נשלח אליך מסמך סודי",
+  "from": "שיתוף קבצים <share@doc-view-il.com>",
+  "bodySnippet": "מסמך \"רשימת קיצוצים 2027\" שותף איתך. כדי לצפות בו יש להתחבר עם חשבון המייל והסיסמה. הקישור יימחק הערב.",
+  "urls": [
+   "https://doc-view-il.com/v/8812"
+  ]
+ },
+ {
+  "id": "XP27",
+  "label": "phishing",
+  "category": "family",
+  "subject": "סבתא, זה אני",
+  "from": "מספר חדש <nehed.new.number@gmail.com>",
+  "bodySnippet": "איבדתי את הטלפון וזה המייל הזמני שלי. אני תקוע בחנות וצריך 1,200 ש\"ח עכשיו, אחזיר מחר. אל תתקשרי למספר הישן ואל תגידי לאמא.",
+  "urls": []
+ },
+ {
+  "id": "XP28",
+  "label": "phishing",
+  "category": "code",
+  "subject": "הקוד הגיע אליך",
+  "from": "מעיין כהן <maayan.c.2231@gmail.com>",
+  "bodySnippet": "היי, ניסיתי להיכנס לקבוצה ובטעות רשמתי את הטלפון שלך. תוכל להעביר לי את שש הספרות שקיבלת עכשיו? זה ממש דחוף.",
+  "urls": []
+ },
+ {
+  "id": "XP29",
+  "label": "phishing",
+  "category": "charity",
+  "subject": "הצילו את הילד נועם",
+  "from": "קרן תקווה <donate@keren-tikva-il.click>",
+  "bodySnippet": "נותרו שעות לגייס את הסכום לניתוח. כל תרומה תוכפל. ניתן לתרום רק בהעברה ישירה לחשבון או בשוברי מתנה. שתפו את הקוד כאן.",
+  "urls": [
+   "https://keren-tikva-il.click/noam"
+  ]
+ },
+ {
+  "id": "XP30",
+  "label": "phishing",
+  "category": "prize",
+  "subject": "מכשיר קפה מחכה לך",
+  "from": "סופר-פארם מבצעים <matana@superpharm-matana.com>",
+  "bodySnippet": "ענית נכון על הסקר ונבחרת בין עשרה זוכים. נשאר לשלם דמי משלוח של 9 ש\"ח ולהזין כרטיס אשראי. הזכייה בתוקף ל-15 דקות.",
+  "urls": [
+   "https://superpharm-matana.com/win"
+  ]
+ },
+ {
+  "id": "XP31",
+  "label": "phishing",
+  "category": "rental",
+  "subject": "הדירה ברמת גן עדיין פנויה",
+  "from": "אורית, בעלת הנכס <orit.nechasim@outlook.com>",
+  "bodySnippet": "יש עוד שלושה מתעניינים. אני בחו\"ל ולכן אי אפשר לראות את הדירה השבוע. תעביר 2,000 ש\"ח ואשלח את המפתח בדואר. אם לא תאהב, אחזיר הכול.",
+  "urls": []
+ },
+ {
+  "id": "XP32",
+  "label": "phishing",
+  "category": "marketplace",
+  "subject": "קונה העגלה שלך שילם",
+  "from": "יד2 תשלומים <pay@yad2-safe-pay.com>",
+  "bodySnippet": "הקונה העביר 650 ש\"ח. כדי לקבל את הכסף לחשבונך הזן את פרטי הכרטיס ואת היתרה הנוכחית. העסקה תתבטל תוך שעה.",
+  "urls": [
+   "https://yad2-safe-pay.com/receive"
+  ]
+ },
+ {
+  "id": "XP33",
+  "label": "phishing",
+  "category": "bank",
+  "subject": "זוהתה העברה של 4,900 ש\"ח",
+  "from": "מוקד הונאות, בנק דיסקונט <fraud@discount-moked.com>",
+  "bodySnippet": "אם לא ביצעת את ההעברה, עצור אותה כאן. יש להזין קוד משתמש, סיסמה וקוד אימות. לאחר חצי שעה לא ניתן יהיה לבטל.",
+  "urls": [
+   "https://discount-moked.com/stop"
+  ]
+ },
+ {
+  "id": "XP34",
+  "label": "phishing",
+  "category": "bank",
+  "subject": "שדרוג האפליקציה הבנקאית",
+  "from": "בנק מזרחי <app@mizrahi-app-upgrade.com>",
+  "bodySnippet": "הגרסה הנוכחית תפסיק לעבוד. הורידו את הגרסה החדשה ישירות מהקישור ולא מחנות האפליקציות, ואשרו את כל ההרשאות.",
+  "urls": [
+   "https://mizrahi-app-upgrade.com/apk"
+  ]
+ },
+ {
+  "id": "XP35",
+  "label": "phishing",
+  "category": "health",
+  "subject": "תוצאה חריגה בבדיקה שלך",
+  "from": "מכבי מעבדות <lab@maccabi-results.net>",
+  "bodySnippet": "התקבלה תוצאה הדורשת תשומת לב. לצפייה יש להזדהות עם מספר זהות, סיסמה ומספר כרטיס לתשלום אגרה של 12 ש\"ח.",
+  "urls": [
+   "https://maccabi-results.net/"
+  ]
+ },
+ {
+  "id": "XP36",
+  "label": "phishing",
+  "category": "student",
+  "subject": "נמחקת מרשימת הסטודנטים",
+  "from": "מזכירות אקדמית <office@uni-students-il.com>",
+  "bodySnippet": "בשל אי הסדרת תשלום, הרישום שלך לסמסטר בוטל. ניתן לחדש אותו עד 18:00 בהזנת שם משתמש, סיסמה וכרטיס אשראי.",
+  "urls": [
+   "https://uni-students-il.com/fix"
+  ]
+ },
+ {
+  "id": "XP37",
+  "label": "phishing",
+  "category": "subscription",
+  "subject": "חויבת ב-349 ש\"ח על נורטון",
+  "from": "מחלקת חידושים <renew@norton-il-renew.com>",
+  "bodySnippet": "המנוי חודש אוטומטית לשלוש שנים. לביטול חייגו עכשיו למוקד 03-5550143. הנציג יתחבר למחשב שלכם ויבצע את ההחזר.",
+  "urls": []
+ },
+ {
+  "id": "XP38",
+  "label": "phishing",
+  "category": "crypto",
+  "subject": "משיכה ממתינה בארנק שלך",
+  "from": "ביטס אוף גולד <wallet@bitsgold-verify.com>",
+  "bodySnippet": "התקבלה בקשה למשיכת כל היתרה. כדי לדחות אותה הזן את שתים-עשרה מילות השחזור של הארנק.",
+  "urls": [
+   "https://bitsgold-verify.com/seed"
+  ]
+ },
+ {
+  "id": "XP39",
+  "label": "phishing",
+  "category": "hr",
+  "subject": "עדכון ימי חופשה: חתימה דחופה",
+  "from": "משאבי אנוש <hr@vacation-update-il.com>",
+  "bodySnippet": "יתרת החופשה שלך תתאפס בסוף השבוע. כדי לשמור עליה היכנס עם סיסמת המחשב שלך ואשר את הנוהל החדש.",
+  "urls": [
+   "https://vacation-update-il.com/sign"
+  ]
+ },
+ {
+  "id": "XP40",
+  "label": "phishing",
+  "category": "telecom",
+  "subject": "חבילת הגלישה נחסמה בחו\"ל",
+  "from": "פלאפון <roaming@pelephone-roam.info>",
+  "bodySnippet": "נפתח חוב של 480 ש\"ח על גלישה. להסרת החסימה יש לשלם עכשיו. הזן מספר כרטיס ותעודת זהות בעמוד המאובטח.",
+  "urls": [
+   "https://pelephone-roam.info/"
+  ]
+ },
+ {
+  "id": "XL01",
+  "label": "legit",
+  "category": "bank",
+  "subject": "זיכוי העמלה בוצע",
+  "from": "max <service@max.co.il>",
+  "bodySnippet": "שלום, בהמשך לשיחתך עם נציגה, זיכינו את הכרטיס ב-18 ש\"ח. הזיכוי יופיע בדף הפירוט הבא. אין צורך לעשות דבר.",
+  "urls": [
+   "https://www.max.co.il/"
+  ]
+ },
+ {
+  "id": "XL02",
+  "label": "legit",
+  "category": "work",
+  "subject": "זמינה לשיחה?",
+  "from": "דנה לביא <dana@lavi-studio.co.il>",
+  "bodySnippet": "יש לי רבע שעה פנויה ב-15:30 ואשמח לעבור איתך על המצגת ללקוח. אם לא מתאים, נדבר מחר בבוקר במשרד.",
+  "urls": []
+ },
+ {
+  "id": "XL03",
+  "label": "legit",
+  "category": "municipal",
+  "subject": "שובר ארנונה ינואר-פברואר",
+  "from": "עיריית באר שבע <noreply@br7.org.il>",
+  "bodySnippet": "השובר הדו-חודשי זמין באזור האישי. הסכום לתשלום 714 ש\"ח, עד ה-15 בינואר. למי שמשלם בהוראת קבע אין צורך בפעולה.",
+  "urls": [
+   "https://www.br7.org.il/"
+  ]
+ },
+ {
+  "id": "XL04",
+  "label": "legit",
+  "category": "delivery",
+  "subject": "ההזמנה יצאה לדרך",
+  "from": "איקאה ישראל <orders@ikea.co.il>",
+  "bodySnippet": "הזמנה 40188273 תגיע ביום רביעי בין 9:00 ל-13:00. המוביל יתקשר חצי שעה לפני. אפשר לשנות מועד עד מחר בצהריים.",
+  "urls": [
+   "https://www.ikea.co.il/orders"
+  ]
+ },
+ {
+  "id": "XL05",
+  "label": "legit",
+  "category": "it",
+  "subject": "תחזוקת Teams במוצאי שבת",
+  "from": "צוות המחשוב <it@uni.ac.il>",
+  "bodySnippet": "השירות לא יהיה זמין בין 22:00 ל-24:00. אין צורך להתחבר מחדש או לשנות סיסמה. שאלות אפשר להפנות לשלוחה 4400.",
+  "urls": []
+ },
+ {
+  "id": "XL06",
+  "label": "legit",
+  "category": "password_reset",
+  "subject": "בקשה לאיפוס סיסמה",
+  "from": "Wix <noreply@wix.com>",
+  "bodySnippet": "קיבלנו בקשה לאפס את הסיסמה של האתר שלך. הקישור תקף לשעה. אם לא ביקשת, אפשר להתעלם מההודעה והסיסמה לא תשתנה.",
+  "urls": [
+   "https://www.wix.com/reset"
+  ]
+ },
+ {
+  "id": "XL07",
+  "label": "legit",
+  "category": "refund",
+  "subject": "הבקשה להחזר נסיעות אושרה",
+  "from": "משאבי אנוש <hr@galil-tech.co.il>",
+  "bodySnippet": "אישרנו החזר של 264 ש\"ח עבור חודש דצמבר. הסכום ייכנס עם המשכורת הקרובה. תודה ששלחת את הקבלות בזמן.",
+  "urls": []
+ },
+ {
+  "id": "XL08",
+  "label": "legit",
+  "category": "telecom",
+  "subject": "סיום תקלה באזורך",
+  "from": "בזק <service@bezeq.co.il>",
+  "bodySnippet": "התקלה שדווחה ברחוב ביאליק טופלה. אם האינטרנט עדיין איטי, כבו את הנתב לדקה והדליקו שוב. מתנצלים על אי הנוחות.",
+  "urls": []
+ },
+ {
+  "id": "XL09",
+  "label": "legit",
+  "category": "mfa",
+  "subject": "מעבר לאימות דו-שלבי: לוח זמנים",
+  "from": "אבטחת מידע <security@uni.ac.il>",
+  "bodySnippet": "החל מפברואר הכניסה למערכות תדרוש אימות בטלפון. תתקיים הדרכה ביום שני בספרייה. אף אחד מהצוות לא יבקש מכם סיסמה או קוד.",
+  "urls": []
+ },
+ {
+  "id": "XL10",
+  "label": "legit",
+  "category": "parking",
+  "subject": "אישור תשלום חניה",
+  "from": "פנגו <noreply@pango.co.il>",
+  "bodySnippet": "החניה ברחוב הנביאים הסתיימה ב-18:42. חויבת ב-11.20 ש\"ח. הפירוט המלא באפליקציה.",
+  "urls": [
+   "https://www.pango.co.il/"
+  ]
+ },
+ {
+  "id": "XL11",
+  "label": "legit",
+  "category": "business",
+  "subject": "ביקורת חדשה על העסק",
+  "from": "דפי עסקים <notify@dapey-asakim.co.il>",
+  "bodySnippet": "לקוחה כתבה עליכם: \"שירות אדיב ומהיר\". מומלץ להגיב לביקורות, זה עוזר ללקוחות הבאים.",
+  "urls": [
+   "https://www.dapey-asakim.co.il/"
+  ]
+ },
+ {
+  "id": "XL12",
+  "label": "legit",
+  "category": "finance",
+  "subject": "דוח רבעוני לקרן ההשתלמות",
+  "from": "אלטשולר שחם <noreply@altshul.co.il>",
+  "bodySnippet": "הדוח לרבעון הרביעי עלה לאזור האישי. התשואה ברבעון הייתה 1.8%. תשואות העבר אינן מבטיחות תשואה עתידית.",
+  "urls": [
+   "https://www.altshul.co.il/"
+  ]
+ },
+ {
+  "id": "XL13",
+  "label": "legit",
+  "category": "job",
+  "subject": "בנוגע לריאיון ביום שלישי",
+  "from": "מיכל ממחלקת גיוס <michal@nevo-soft.co.il>",
+  "bodySnippet": "היה נעים להכיר. נשמח להזמין אותך לשלב הבא, שעה וחצי עם ראש הצוות. מתאים לך ב-10:00 במשרדנו בהרצליה?",
+  "urls": []
+ },
+ {
+  "id": "XL14",
+  "label": "legit",
+  "category": "job",
+  "subject": "הצעת עבודה ממתינה לחתימתך",
+  "from": "נבו תוכנה <hr@nevo-soft.co.il>",
+  "bodySnippet": "בהמשך לשיחתנו מצורף החוזה. קחי כמה ימים לעבור עליו, ואם משהו לא ברור אפשר להתקשר אליי. את הטפסים נמלא יחד ביום הראשון.",
+  "urls": [],
+  "attachments": [
+   {
+    "filename": "contract.pdf",
+    "isZip": false
+   }
+  ],
+  "hasZip": false
+ },
+ {
+  "id": "XL15",
+  "label": "legit",
+  "category": "supplier",
+  "subject": "חשבונית 8790",
+  "from": "אורן מערכות בע\"מ <office@oren-systems.co.il>",
+  "bodySnippet": "מצורפת חשבונית על עבודות דצמבר, 12,300 ש\"ח, שוטף פלוס 30. פרטי החשבון לא השתנו. תודה ושנה טובה.",
+  "urls": [],
+  "attachments": [
+   {
+    "filename": "invoice_8790.pdf",
+    "isZip": false
+   }
+  ],
+  "hasZip": false
+ },
+ {
+  "id": "XL16",
+  "label": "legit",
+  "category": "supplier",
+  "subject": "אישור קבלת תשלום",
+  "from": "נדל\"ן השרון <office@nadlan-hasharon.co.il>",
+  "bodySnippet": "התשלום השני התקבל, והקבלה מצורפת. התשלום הבא לפי ההסכם בתחילת מרץ.",
+  "urls": [],
+  "attachments": [
+   {
+    "filename": "receipt.pdf",
+    "isZip": false
+   }
+  ],
+  "hasZip": false
+ },
+ {
+  "id": "XL17",
+  "label": "legit",
+  "category": "payroll",
+  "subject": "תיקון בתלוש דצמבר",
+  "from": "חשבות שכר <payroll@galil-tech.co.il>",
+  "bodySnippet": "נפלה טעות בחישוב שעות נוספות. ההפרש, 312 ש\"ח, יתווסף לתלוש ינואר. אין צורך לשלוח טפסים.",
+  "urls": []
+ },
+ {
+  "id": "XL18",
+  "label": "legit",
+  "category": "legal",
+  "subject": "מועד דיון בתביעה קטנה",
+  "from": "עו\"ד רונן שקד <ronen@shaked-law.co.il>",
+  "bodySnippet": "הדיון נקבע ל-3 בפברואר בשעה 9:30. ניפגש רבע שעה קודם בכניסה. תביא בבקשה את החוזה המקורי ואת הקבלות.",
+  "urls": []
+ },
+ {
+  "id": "XL19",
+  "label": "legit",
+  "category": "document",
+  "subject": "שיתפתי איתך את התקציב",
+  "from": "יעל ממן <yael@galil-tech.co.il>",
+  "bodySnippet": "הגיליון פתוח לעריכה לכל הצוות. נשאר לי למלא את שורת הנסיעות, אז אל תסגרו אותו לפני יום חמישי.",
+  "urls": [
+   "https://docs.google.com/spreadsheets/d/budget2027"
+  ]
+ },
+ {
+  "id": "XL20",
+  "label": "legit",
+  "category": "attachment",
+  "subject": "הצעת מחיר לשיפוץ המטבח",
+  "from": "נגריית אלון <alon@nagariat-alon.co.il>",
+  "bodySnippet": "תודה על הביקור. בקובץ יש שתי אפשרויות, עם אי ובלי אי. המחיר כולל הובלה והתקנה. ההצעה בתוקף חודש.",
+  "urls": [],
+  "attachments": [
+   {
+    "filename": "kitchen.pdf",
+    "isZip": false
+   }
+  ],
+  "hasZip": false
+ },
+ {
+  "id": "XL21",
+  "label": "legit",
+  "category": "family",
+  "subject": "הגעתי!",
+  "from": "נדב <nadav.biton@gmail.com>",
+  "bodySnippet": "נחתתי בשלום, הכול בסדר. הטלפון המקומי יעבוד רק מחר. תגידי לסבתא שאני מתקשר בשבת.",
+  "urls": []
+ },
+ {
+  "id": "XL22",
+  "label": "legit",
+  "category": "code",
+  "subject": "קוד לאישור העסקה",
+  "from": "PayBox <noreply@payboxapp.com>",
+  "bodySnippet": "הקוד שלך הוא 604118 והוא תקף ל-5 דקות. אל תמסרו אותו לאף אחד, גם לא למי שמציג את עצמו כנציג שלנו.",
+  "urls": []
+ },
+ {
+  "id": "XL23",
+  "label": "legit",
+  "category": "charity",
+  "subject": "קבלה על תרומה",
+  "from": "לתת <office@latet.org.il>",
+  "bodySnippet": "תודה על תרומתך בסך 100 ש\"ח. הקבלה מצורפת ומוכרת לצורכי מס לפי סעיף 46.",
+  "urls": [
+   "https://www.latet.org.il/"
+  ],
+  "attachments": [
+   {
+    "filename": "receipt_latet.pdf",
+    "isZip": false
+   }
+  ],
+  "hasZip": false
+ },
+ {
+  "id": "XL24",
+  "label": "legit",
+  "category": "marketing",
+  "subject": "נקודות המועדון שלך",
+  "from": "סופר-פארם <club@super-pharm.co.il>",
+  "bodySnippet": "צברת 340 נקודות, ששוות 34 ש\"ח בקנייה הבאה. הנקודות בתוקף עד סוף מרץ. להסרה מרשימת התפוצה לחצו בתחתית ההודעה.",
+  "urls": [
+   "https://shop.super-pharm.co.il/"
+  ]
+ },
+ {
+  "id": "XL25",
+  "label": "legit",
+  "category": "rental",
+  "subject": "חוזה לדירה בגבעתיים",
+  "from": "אורית שמש <orit.shemesh@gmail.com>",
+  "bodySnippet": "היה נחמד להיפגש אתמול בדירה. מצורפת טיוטת החוזה. תעברו עליה בשקט, ואת הפיקדון תביאו בצ'ק כשנחתום אצלי.",
+  "urls": [],
+  "attachments": [
+   {
+    "filename": "hoze.pdf",
+    "isZip": false
+   }
+  ],
+  "hasZip": false
+ },
+ {
+  "id": "XL26",
+  "label": "legit",
+  "category": "marketplace",
+  "subject": "המודעה שלך אושרה",
+  "from": "יד2 <noreply@yad2.co.il>",
+  "bodySnippet": "המודעה \"עגלת תינוק במצב מצוין\" פורסמה ותופיע באתר 30 יום. טיפ: אל תמסרו פרטי כרטיס לקונים.",
+  "urls": [
+   "https://www.yad2.co.il/my-ads"
+  ]
+ },
+ {
+  "id": "XL27",
+  "label": "legit",
+  "category": "bank",
+  "subject": "העברה יצאה מחשבונך",
+  "from": "בנק דיסקונט <noreply@discountbank.co.il>",
+  "bodySnippet": "בוצעה העברה של 1,800 ש\"ח לאורית שמש לפי הוראתך. אם אינך מזהה את הפעולה, התקשר למספר שבגב הכרטיס.",
+  "urls": [
+   "https://www.discountbank.co.il/"
+  ]
+ },
+ {
+  "id": "XL28",
+  "label": "legit",
+  "category": "bank",
+  "subject": "שינויים בתעריפון",
+  "from": "בנק מזרחי טפחות <info@mizrahi-tefahot.co.il>",
+  "bodySnippet": "מ-1 בפברואר יתעדכנו חלק מהעמלות. הטבלה המלאה באתר ובסניפים. ללקוחות במסלול הבסיסי אין שינוי.",
+  "urls": [
+   "https://www.mizrahi-tefahot.co.il/"
+  ]
+ },
+ {
+  "id": "XL29",
+  "label": "legit",
+  "category": "health",
+  "subject": "תוצאות המעבדה עלו",
+  "from": "מכבי שירותי בריאות <noreply@maccabi4u.co.il>",
+  "bodySnippet": "תוצאות הבדיקה מיום ראשון זמינות באתר. הרופאה תעבור עליהן בביקור הבא. אין צורך להגיע מוקדם יותר.",
+  "urls": [
+   "https://online.maccabi4u.co.il/"
+  ]
+ },
+ {
+  "id": "XL30",
+  "label": "legit",
+  "category": "student",
+  "subject": "הרישום לסמסטר ב' נפתח",
+  "from": "מזכירות המחלקה <office@uni.ac.il>",
+  "bodySnippet": "ההרשמה לקורסי בחירה נפתחת ביום ראשון ב-8:00 ונסגרת כעבור שבועיים. מי שיש לו חוב ספרייה מתבקש להסדיר אותו לפני כן.",
+  "urls": [
+   "https://www.uni.ac.il/registration"
+  ]
+ },
+ {
+  "id": "XL31",
+  "label": "legit",
+  "category": "student",
+  "subject": "הארכה לתרגיל 4",
+  "from": "ד\"ר טל אשכנזי <tal.ashkenazi@uni.ac.il>",
+  "bodySnippet": "לבקשת רבים ההגשה נדחתה ליום חמישי בחצות. לא יינתנו הארכות נוספות. שעת הקבלה השבוע ב-Zoom.",
+  "urls": []
+ },
+ {
+  "id": "XL32",
+  "label": "legit",
+  "category": "subscription",
+  "subject": "חידוש מנוי: 7 ימים",
+  "from": "הארץ <subs@haaretz.co.il>",
+  "bodySnippet": "המנוי הדיגיטלי יתחדש ב-9 בינואר ב-39.90 ש\"ח לחודש. אפשר לבטל או לשנות מסלול באזור האישי.",
+  "urls": [
+   "https://www.haaretz.co.il/account"
+  ]
+ },
+ {
+  "id": "XL33",
+  "label": "legit",
+  "category": "hr",
+  "subject": "יתרת ימי החופשה שלך",
+  "from": "משאבי אנוש <hr@galil-tech.co.il>",
+  "bodySnippet": "נכון לסוף דצמבר עומדות לרשותך 9 ימי חופשה. עד חמישה ימים עוברים לשנה הבאה. מי שמתכנן חופשה בפסח, נא לתאם עם המנהל.",
+  "urls": []
+ },
+ {
+  "id": "XL34",
+  "label": "legit",
+  "category": "telecom",
+  "subject": "חבילת חו\"ל הופעלה",
+  "from": "פלאפון <noreply@pelephone.co.il>",
+  "bodySnippet": "החבילה ליוון פעילה ל-8 ימים וכוללת 10 ג'יגה. נשלח הודעה כשיישארו 20% מהנפח. נסיעה טובה!",
+  "urls": [
+   "https://www.pelephone.co.il/"
+  ]
+ },
+ {
+  "id": "XL35",
+  "label": "legit",
+  "category": "travel",
+  "subject": "שינוי שער: טיסה LY385",
+  "from": "אל על <noreply@elal.co.il>",
+  "bodySnippet": "הטיסה תצא משער C7 במקום B4. שעת העלייה למטוס לא השתנתה, 14:20. נתראה על הסיפון.",
+  "urls": [
+   "https://www.elal.com/"
+  ]
+ },
+ {
+  "id": "XL36",
+  "label": "legit",
+  "category": "community",
+  "subject": "אספת דיירים ביום שני",
+  "from": "ועד הבית, הגפן 12 <vaad.hagefen12@gmail.com>",
+  "bodySnippet": "נדבר על תיקון הגג ועל הצעות המחיר למעלית. חשוב שיהיה נציג מכל דירה. מי שלא יכול להגיע, שישלח הערות עד ראשון.",
+  "urls": []
+ },
+ {
+  "id": "XL37",
+  "label": "legit",
+  "category": "police",
+  "subject": "אישור הגשת תלונה מקוונת",
+  "from": "משטרת ישראל <noreply@police.gov.il>",
+  "bodySnippet": "תלונתך על אובדן אופניים נקלטה. מספר האסמכתא 118274. חוקר ייצור קשר אם יידרש מידע נוסף.",
+  "urls": [
+   "https://www.gov.il/he/service/police"
+  ]
+ },
+ {
+  "id": "XL38",
+  "label": "legit",
+  "category": "personal",
+  "subject": "דחוף: מי לוקח את הילדים?",
+  "from": "שירה <shira.adler@gmail.com>",
+  "bodySnippet": "נתקעתי בפקק באיילון ולא אספיק לגן עד 16:00. אתה יכול להגיע? אם לא, אבקש מאמא של איתי. תענה לי מהר בבקשה.",
+  "urls": []
+ },
+ {
+  "id": "XL39",
+  "label": "legit",
+  "category": "personal",
+  "subject": "עוגה ליום שישי",
+  "from": "עמית <amit.regev@walla.co.il>",
+  "bodySnippet": "אני מביא עוגת גבינה, מישהו אחראי על השתייה? אבא אמר שהוא מכין סלטים. ניפגש בשבע.",
+  "urls": []
+ },
+ {
+  "id": "XL40",
+  "label": "legit",
+  "category": "security_notice",
+  "subject": "התחברות ממכשיר חדש",
+  "from": "Google <no-reply@accounts.google.com>",
+  "bodySnippet": "זוהתה התחברות לחשבון ממחשב Windows בבאר שבע. אם זה היה אתה, אין צורך לעשות דבר. אם לא, בדוק את הפעילות בחשבון.",
+  "urls": [
+   "https://myaccount.google.com/notifications"
+  ]
+ }
+]

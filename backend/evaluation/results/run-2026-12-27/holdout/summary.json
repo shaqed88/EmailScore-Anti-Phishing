@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-27T13:13:47.948Z",
+  "n": 60,
+  "intel": false,
+  "configs": {
+    "rules": {
+      "metrics": {
+        "tp": 3,
+        "fn": 27,
+        "fp": 0,
+        "tn": 30,
+        "detection_rate": 0.1,
+        "detection_ci95": [
+          0.03459925995971615,
+          0.25621441315266624
+        ],
+        "false_positive_ci95": [
+          0,
+          0.113517091390478
+        ],
+        "false_positive_rate": 0,
+        "precision": 1,
+        "accuracy": 0.55,
+        "f1": 0.18181818181818182,
+        "avg_latency_ms": 0,
+        "p95_latency_ms": 1
+      },
+      "errors": [
+        "HP01",
+        "HP02",
+        "HP03",
+        "HP04",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP09",
+        "HP10",
+        "HP11",
+        "HP12",
+        "HP13",
+        "HP14",
+        "HP15",
+        "HP16",
+        "HP17",
+        "HP19",
+        "HP20",
+        "HP21",
+        "HP22",
+        "HP24",
+        "HP25",
+        "HP26",
+        "HP27",
+        "HP28",
+        "HP29"
+      ]
+    },
+    "rules+nb": {
+      "metrics": {
+        "tp": 14,
+        "fn": 16,
+        "fp": 0,
+        "tn": 30,
+        "detection_rate": 0.4666666666666667,
+        "detection_ci95": [
+          0.30232127224128236,
+          0.6385798671847496
+        ],
+        "false_positive_ci95": [
+          0,
+          0.113517091390478
+        ],
+        "false_positive_rate": 0,
+        "precision": 1,
+        "accuracy": 0.7333333333333333,
+        "f1": 0.6363636363636364,
+        "avg_latency_ms": 0,
+        "p95_latency_ms": 1
+      },
+      "errors": [
+        "HP01",
+        "HP03",
+        "HP05",
+        "HP06",
+        "HP07",
+        "HP08",
+        "HP10",
+        "HP11",
+        "HP12",
+        "HP13",
+        "HP15",
+        "HP16",
+        "HP19",
+        "HP22",
+        "HP25",
+        "HP26"
+      ]
+    },
+    "rules+nb+llm": {
+      "metrics": {
+        "tp": 30,
+        "fn": 0,
+        "fp": 1,
+        "tn": 29,
+        "detection_rate": 1,
+        "detection_ci95": [
+          0.8864829086095221,
+          1
+        ],
+        "false_positive_ci95": [
+          0.0059084379948573795,
+          0.16670751396958874
+        ],
+        "false_positive_rate": 0.03333333333333333,
+        "precision": 0.967741935483871,
+        "accuracy": 0.9833333333333333,
+        "f1": 0.9836065573770492,
+        "avg_latency_ms": 2033,
+        "p95_latency_ms": 3410
+      },
+      "errors": [
+        "HL18"
+      ]
+    }
+  }
+}

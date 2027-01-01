@@ -1,0 +1,84 @@
+{
+  "folds": 10,
+  "messages": 240,
+  "rows": [
+    {
+      "alpha": 0.1,
+      "bigrams": false,
+      "tp": 110,
+      "fn": 10,
+      "fp": 21,
+      "tn": 99,
+      "wrong": {
+        "en": 20,
+        "he": 11
+      },
+      "accuracy": 0.8708333333333333
+    },
+    {
+      "alpha": 0.3,
+      "bigrams": false,
+      "tp": 111,
+      "fn": 9,
+      "fp": 23,
+      "tn": 97,
+      "wrong": {
+        "en": 19,
+        "he": 13
+      },
+      "accuracy": 0.8666666666666667
+    },
+    {
+      "alpha": 1,
+      "bigrams": false,
+      "tp": 112,
+      "fn": 8,
+      "fp": 25,
+      "tn": 95,
+      "wrong": {
+        "en": 18,
+        "he": 15
+      },
+      "accuracy": 0.8625
+    },
+    {
+      "alpha": 0.1,
+      "bigrams": true,
+      "tp": 110,
+      "fn": 10,
+      "fp": 23,
+      "tn": 97,
+      "wrong": {
+        "en": 20,
+        "he": 13
+      },
+      "accuracy": 0.8625
+    },
+    {
+      "alpha": 0.3,
+      "bigrams": true,
+      "tp": 110,
+      "fn": 10,
+      "fp": 23,
+      "tn": 97,
+      "wrong": {
+        "en": 19,
+        "he": 14
+      },
+      "accuracy": 0.8625
+    },
+    {
+      "alpha": 1,
+      "bigrams": true,
+      "tp": 113,
+      "fn": 7,
+      "fp": 25,
+      "tn": 95,
+      "wrong": {
+        "en": 18,
+        "he": 14
+      },
+      "accuracy": 0.8666666666666667
+    }
+  ]
+}

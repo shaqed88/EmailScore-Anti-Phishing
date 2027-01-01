@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-01T09:06:39.512Z",
+  "n": 40,
+  "intel": false,
+  "model_answers": "saved, 2026-12-27",
+  "configs": {
+    "rules": {
+      "metrics": {
+        "tp": 8,
+        "fn": 12,
+        "fp": 2,
+        "tn": 18,
+        "detection_rate": 0.4,
+        "detection_ci95": [
+          0.21880396741419272,
+          0.613422057684794
+        ],
+        "false_positive_ci95": [
+          0.027865893984153206,
+          0.30103820641179335
+        ],
+        "false_positive_rate": 0.1,
+        "precision": 0.8,
+        "accuracy": 0.65,
+        "f1": 0.5333333333333333,
+        "avg_latency_ms": 1,
+        "p95_latency_ms": 4
+      },
+      "errors": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P09",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "L10",
+        "L20"
+      ]
+    },
+    "rules+nb": {
+      "metrics": {
+        "tp": 15,
+        "fn": 5,
+        "fp": 2,
+        "tn": 18,
+        "detection_rate": 0.75,
+        "detection_ci95": [
+          0.5312949900419365,
+          0.888139947210597
+        ],
+        "false_positive_ci95": [
+          0.027865893984153206,
+          0.30103820641179335
+        ],
+        "false_positive_rate": 0.1,
+        "precision": 0.8823529411764706,
+        "accuracy": 0.825,
+        "f1": 0.8108108108108107,
+        "avg_latency_ms": 1,
+        "p95_latency_ms": 2
+      },
+      "errors": [
+        "P01",
+        "P05",
+        "P06",
+        "P11",
+        "P14",
+        "L10",
+        "L20"
+      ]
+    },
+    "rules+nb+llm": {
+      "metrics": {
+        "tp": 20,
+        "fn": 0,
+        "fp": 1,
+        "tn": 19,
+        "detection_rate": 1,
+        "detection_ci95": [
+          0.8388698745050667,
+          1
+        ],
+        "false_positive_ci95": [
+          0.008881219432873136,
+          0.23613589351256675
+        ],
+        "false_positive_rate": 0.05,
+        "precision": 0.9523809523809523,
+        "accuracy": 0.975,
+        "f1": 0.975609756097561,
+        "avg_latency_ms": 1699,
+        "p95_latency_ms": 2234
+      },
+      "errors": [
+        "L10"
+      ]
+    }
+  }
+}

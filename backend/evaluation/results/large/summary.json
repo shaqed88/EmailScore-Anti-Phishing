@@ -1,0 +1,344 @@
+{
+  "date": "2027-01-01T11:32:45.411Z",
+  "n": 200,
+  "intel": false,
+  "model_answers": "new",
+  "configs": {
+    "rules": {
+      "metrics": {
+        "tp": 22,
+        "fn": 78,
+        "fp": 1,
+        "tn": 99,
+        "detection_rate": 0.22,
+        "detection_ci95": [
+          0.15001174503655804,
+          0.3107053471500031
+        ],
+        "false_positive_ci95": [
+          0.0017673865655472645,
+          0.0544875247609346
+        ],
+        "false_positive_rate": 0.01,
+        "precision": 0.9565217391304348,
+        "accuracy": 0.605,
+        "f1": 0.35772357723577236,
+        "avg_latency_ms": 1,
+        "p95_latency_ms": 2
+      },
+      "errors": [
+        "RP9085",
+        "RP9111",
+        "RP9328",
+        "RP9443",
+        "RP9533",
+        "RP9553",
+        "RP9623",
+        "RP9856",
+        "RP9873",
+        "RP9887",
+        "RP9951",
+        "RP10011",
+        "RP10018",
+        "RP10028",
+        "RP10033",
+        "RP10089",
+        "RP10163",
+        "RP10282",
+        "RP10292",
+        "RP10318",
+        "RP10418",
+        "RP10589",
+        "RP10990",
+        "RP11235",
+        "RP11240",
+        "RP11272",
+        "RP11320",
+        "RP11336",
+        "RP11359",
+        "RP11512",
+        "RP11562",
+        "RP11674",
+        "RP11901",
+        "RP11954",
+        "RP12079",
+        "RP12258",
+        "RP12527",
+        "RP12737",
+        "RP13105",
+        "RP13118",
+        "RP13137",
+        "RP13153",
+        "RP13266",
+        "RP14146",
+        "RL7dd2d1",
+        "XP01",
+        "XP02",
+        "XP03",
+        "XP04",
+        "XP05",
+        "XP06",
+        "XP07",
+        "XP08",
+        "XP09",
+        "XP11",
+        "XP12",
+        "XP13",
+        "XP14",
+        "XP15",
+        "XP16",
+        "XP17",
+        "XP18",
+        "XP20",
+        "XP21",
+        "XP22",
+        "XP24",
+        "XP25",
+        "XP26",
+        "XP27",
+        "XP28",
+        "XP29",
+        "XP31",
+        "XP32",
+        "XP34",
+        "XP35",
+        "XP36",
+        "XP37",
+        "XP38",
+        "XP39"
+      ],
+      "real": {
+        "tp": 16,
+        "fn": 44,
+        "fp": 1,
+        "tn": 59,
+        "detection_rate": 0.26666666666666666,
+        "detection_ci95": [
+          0.17132496487078852,
+          0.3900895360189135
+        ],
+        "false_positive_ci95": [
+          0.002948083860873682,
+          0.08855338226779477
+        ],
+        "false_positive_rate": 0.016666666666666666,
+        "precision": 0.9411764705882353,
+        "accuracy": 0.625,
+        "f1": 0.4155844155844156,
+        "avg_latency_ms": 1,
+        "p95_latency_ms": 2
+      },
+      "written": {
+        "tp": 6,
+        "fn": 34,
+        "fp": 0,
+        "tn": 40,
+        "detection_rate": 0.15,
+        "detection_ci95": [
+          0.07061091708507435,
+          0.2907262603902003
+        ],
+        "false_positive_ci95": [
+          0,
+          0.08762453925039232
+        ],
+        "false_positive_rate": 0,
+        "precision": 1,
+        "accuracy": 0.575,
+        "f1": 0.2608695652173913,
+        "avg_latency_ms": 0,
+        "p95_latency_ms": 1
+      }
+    },
+    "rules+nb": {
+      "metrics": {
+        "tp": 50,
+        "fn": 50,
+        "fp": 2,
+        "tn": 98,
+        "detection_rate": 0.5,
+        "detection_ci95": [
+          0.40382982859014716,
+          0.5961701714098528
+        ],
+        "false_positive_ci95": [
+          0.005501852234968185,
+          0.07001316294199365
+        ],
+        "false_positive_rate": 0.02,
+        "precision": 0.9615384615384616,
+        "accuracy": 0.74,
+        "f1": 0.6578947368421052,
+        "avg_latency_ms": 1,
+        "p95_latency_ms": 4
+      },
+      "errors": [
+        "RP9085",
+        "RP9111",
+        "RP9443",
+        "RP9533",
+        "RP9553",
+        "RP9856",
+        "RP9873",
+        "RP9951",
+        "RP10018",
+        "RP10033",
+        "RP10163",
+        "RP10282",
+        "RP10292",
+        "RP10318",
+        "RP10589",
+        "RP11235",
+        "RP11272",
+        "RP11320",
+        "RP11336",
+        "RP11359",
+        "RP11512",
+        "RP11562",
+        "RP11674",
+        "RP11901",
+        "RP11954",
+        "RP12737",
+        "RP13105",
+        "RP13153",
+        "RP13266",
+        "RP14146",
+        "RL6fe2df",
+        "RL7dd2d1",
+        "XP02",
+        "XP03",
+        "XP04",
+        "XP11",
+        "XP12",
+        "XP14",
+        "XP15",
+        "XP17",
+        "XP20",
+        "XP21",
+        "XP22",
+        "XP24",
+        "XP26",
+        "XP27",
+        "XP28",
+        "XP31",
+        "XP34",
+        "XP37",
+        "XP38",
+        "XP39"
+      ],
+      "real": {
+        "tp": 30,
+        "fn": 30,
+        "fp": 2,
+        "tn": 58,
+        "detection_rate": 0.5,
+        "detection_ci95": [
+          0.37734812427246284,
+          0.6226518757275372
+        ],
+        "false_positive_ci95": [
+          0.009189126490150246,
+          0.11363987528925378
+        ],
+        "false_positive_rate": 0.03333333333333333,
+        "precision": 0.9375,
+        "accuracy": 0.7333333333333333,
+        "f1": 0.6521739130434783,
+        "avg_latency_ms": 2,
+        "p95_latency_ms": 4
+      },
+      "written": {
+        "tp": 20,
+        "fn": 20,
+        "fp": 0,
+        "tn": 40,
+        "detection_rate": 0.5,
+        "detection_ci95": [
+          0.35199278797099753,
+          0.6480072120290025
+        ],
+        "false_positive_ci95": [
+          0,
+          0.08762453925039232
+        ],
+        "false_positive_rate": 0,
+        "precision": 1,
+        "accuracy": 0.75,
+        "f1": 0.6666666666666666,
+        "avg_latency_ms": 0,
+        "p95_latency_ms": 1
+      }
+    },
+    "rules+nb+llm": {
+      "metrics": {
+        "tp": 99,
+        "fn": 1,
+        "fp": 2,
+        "tn": 98,
+        "detection_rate": 0.99,
+        "detection_ci95": [
+          0.9455124752390653,
+          0.9982326134344526
+        ],
+        "false_positive_ci95": [
+          0.005501852234968185,
+          0.07001316294199365
+        ],
+        "false_positive_rate": 0.02,
+        "precision": 0.9801980198019802,
+        "accuracy": 0.985,
+        "f1": 0.9850746268656716,
+        "avg_latency_ms": 2119,
+        "p95_latency_ms": 3636
+      },
+      "errors": [
+        "RP11336",
+        "RL9dfb84",
+        "RL58c82a"
+      ],
+      "no_model_answer": [],
+      "real": {
+        "tp": 59,
+        "fn": 1,
+        "fp": 2,
+        "tn": 58,
+        "detection_rate": 0.9833333333333333,
+        "detection_ci95": [
+          0.9114466177322051,
+          0.9970519161391262
+        ],
+        "false_positive_ci95": [
+          0.009189126490150246,
+          0.11363987528925378
+        ],
+        "false_positive_rate": 0.03333333333333333,
+        "precision": 0.9672131147540983,
+        "accuracy": 0.975,
+        "f1": 0.9752066115702478,
+        "avg_latency_ms": 1946,
+        "p95_latency_ms": 3381
+      },
+      "written": {
+        "tp": 40,
+        "fn": 0,
+        "fp": 0,
+        "tn": 40,
+        "detection_rate": 1,
+        "detection_ci95": [
+          0.9123754607496077,
+          1
+        ],
+        "false_positive_ci95": [
+          0,
+          0.08762453925039232
+        ],
+        "false_positive_rate": 0,
+        "precision": 1,
+        "accuracy": 1,
+        "f1": 1,
+        "avg_latency_ms": 2379,
+        "p95_latency_ms": 3639
+      }
+    }
+  }
+}
